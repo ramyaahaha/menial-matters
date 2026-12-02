@@ -1,0 +1,26 @@
+---
+layout: default
+---
+{% assign book_posts = site.posts %}
+{% if site.book_order == "oldest" %}{% assign book_posts = site.posts | reverse %}{% endif %}
+{% for p in book_posts %}{% if p.url == page.url %}{% assign next_index = forloop.index %}{% endif %}{% endfor %}
+{% if next_index %}{% assign next_post = book_posts[next_index] %}{% endif %}
+{% if next_post %}
+  {% assign next_url = next_post.url | relative_url %}
+  {% assign next_label = "Next entry: " | append: next_post.title %}
+{% else %}
+  {% assign next_url = '/' | relative_url | append: '#end' %}
+  {% assign next_label = "To be continued" %}
+{% endif %}
+<div class="book" data-kind="entry" data-home="{{ '/' | relative_url }}" data-next="{{ next_url }}">
+  <section class="sheet flow-src">
+    <p class="date">{{ page.date | date: "%A, %B %-d, %Y" }}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.image %}
+      {% if page.image contains '://' %}{% assign img = page.image %}{% else %}{% assign img = page.image | relative_url %}{% endif %}
+      <img src="{{ img }}" alt="{{ page.image_alt | escape }}">
+    {% endif %}
+    {{ content }}
+    <p class="next-entry"><a href="{{ next_url }}">{{ next_label }} &rsaquo;</a></p>
+  </section>
+</div>

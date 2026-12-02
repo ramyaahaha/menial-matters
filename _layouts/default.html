@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.layout == 'post' %}{{ page.date | date: "%B %-d, %Y" }} - {{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gaegu:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ '/assets/book.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+  <main class="stage">
+    {{ content }}
+  </main>
+  <script src="{{ '/assets/book.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+</body>
+</html>

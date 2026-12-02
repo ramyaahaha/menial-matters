@@ -1,0 +1,26 @@
+title: "Menial matters"
+description: "notes and dispatches from my brain"
+lang: en
+
+baseurl: "/menial-matters"
+
+cover_title: "Ramya and her menial matters.."
+
+book_order: oldest
+
+note: |
+  If my brain ever succumbs to a neurological disease, read these to me to while I am put to sleep, to remind me of my fulfilling days on earth.
+
+  A big tight hug of gratitude and love for all the people who've made my life as amazing and worth living as it is.
+
+permalink: /:year/:month/:day/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: post
+
+exclude:
+  - README.md

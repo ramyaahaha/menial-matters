@@ -1,0 +1,49 @@
+---
+layout: default
+---
+{% assign book_posts = site.posts %}
+{% if site.book_order == "oldest" %}{% assign book_posts = site.posts | reverse %}{% endif %}
+<div class="book" data-kind="home">
+
+  <section class="sheet cover" id="cover">
+    <h1>{{ site.cover_title | default: site.title }}</h1>
+    <p>{{ site.description }}</p>
+    <p class="hint">Swipe to open</p>
+  </section>
+
+  <section class="sheet note" id="note">
+    {{ site.note | markdownify }}
+  </section>
+
+  <section class="sheet" id="contents" data-contents>
+    <h2>Contents</h2>
+    <ol class="toc">
+      {% for post in book_posts %}
+      <li><a href="{{ post.url | relative_url }}"><span class="t">{{ post.title }}</span><span class="d">{{ post.date | date: "%b %-d, %Y" }}</span></a></li>
+      {% endfor %}
+    </ol>
+  </section>
+
+  {% for post in book_posts %}
+  {% assign words = post.preview | default: 40 %}
+  <section class="sheet preview" id="e-{{ post.url | slugify }}">
+    <p class="date">{{ post.date | date: "%A, %B %-d, %Y" }}</p>
+    <h2>{{ post.title }}</h2>
+    {% if post.image %}
+      {% if post.image contains '://' %}{% assign img = post.image %}{% else %}{% assign img = post.image | relative_url %}{% endif %}
+      <img src="{{ img }}" alt="{{ post.image_alt | escape }}">
+    {% endif %}
+    {% if words > 0 %}
+    <p class="text">{{ post.content | strip_html | normalize_whitespace | truncatewords: words }}</p>
+    {% else %}
+    <p class="text"></p>
+    {% endif %}
+    <a class="open" href="{{ post.url | relative_url }}">read entry</a>
+  </section>
+  {% endfor %}
+
+  <section class="sheet end" id="end">
+    <a class="open" href="#cover">Back to the cover</a>
+  </section>
+
+</div>
