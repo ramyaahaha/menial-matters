@@ -18,17 +18,28 @@ I thought 2026 would be the most mechnaical, dumb, stupid year of my life. I am 
 
 **Other stuff I learnt in 2026**
 
-1. Love (in all forms and shapes) indeed does conquer all
-2. Learnt how to not fight inconvenient feelings in my body and brain
-3. It’ll pass -> It does pass.
-4. To be slightly less “not ok” with boredom, slowness and rotting
-5. hopefulness-> action -> hope cycle beats all cycles of misery and doomsday feeling in the stomach
-6. Speaking on phone calls is so much more ___ than texting.
-7. Taking walks
-8. Making friends makes a good enough hobby
-9. I have hobbies. Yes, multiple now
-10. To be slightly more okay at being average at things
-11. There’s a set number of times one has to fail, be miserable, be bad at something before getting near to being good at it. and that’s the process.
-12. calculus, probability, discrete mathematics, linear algebra are soOO intimate.
+•	Love (in all forms and shapes) indeed does conquer all
+
+•	Learnt how to not fight inconvenient feelings in my body and brain
+
+•	It’ll pass -> It does pass.
+
+•	To be slightly less “not ok” with boredom, slowness and rotting
+
+•	hopefulness-> action -> hope cycle beats all cycles of misery and doomsday feeling in the stomach
+
+•	Speaking on phone calls is so much more ___ than texting.
+
+•	Taking walks
+
+•	Making friends makes a good enough hobby
+
+•	I have hobbies. Yes, multiple now
+
+•	To be slightly more okay at being average at things
+
+•	There’s a set number of times one has to fail, be miserable, be bad at something before getting near to being good at it. and that’s the process.
+
+•	calculus, probability, discrete mathematics, linear algebra are soOO intimate.
 
 I have 37 people in my close friends status. And there’s at least eight others who’re not in looped into my updates, but are my people. That’s a fucking win. A classroom full of people.
