@@ -8,19 +8,26 @@ I thought 2026 would be the most mechnaical, dumb, stupid year of my life. I am 
 **Brain tattoos from 2026**
 
 1. Define people by the things that they love
+
 2. it does pass
+
 3. efficiency, optimizing and strategizing every step we take, everything we do (especially as time being the underlying metric; followed by the premise that time is a limited, exploitable resource) robs something very natural and universal from the experience
+
 4. we’re not in the universe; we are the universe
+
 5. Take more walks
+
 6. rituals
+
 7. Difficulty and inconvenience is just unfamiliarity
+
 8. It's as simple as just sitting through it.
 
 **Other stuff I learnt in 2026**
 
 •	Love (in all forms and shapes) indeed does conquer all
 
-•	Learnt how to not fight inconvenient feelings in my body and brain
+•	Learnt how to not fight every inconvenient feeling in my body and brain
 
 •	It’ll pass -> It does pass.
 
