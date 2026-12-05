@@ -199,16 +199,16 @@
   wrap.innerHTML =
     '<div class="np-backdrop"></div>' +
     '<div class="notes-panel" role="dialog" aria-modal="true" aria-labelledby="np-title" tabindex="-1">' +
-      '<div class="np-head"><h2 id="np-title">Notes on this entry</h2>' +
+      '<div class="np-head"><h2 id="np-title">Annotations</h2>' +
       '<button type="button" class="np-close" aria-label="Close notes">\u00d7</button></div>' +
       '<ul class="np-list" aria-live="polite"></ul>' +
       '<form class="np-form">' +
         '<label>Your name<input name="name" maxlength="40" autocomplete="nickname" placeholder="leave empty to stay anonymous"></label>' +
         '<label>Your note<textarea name="note" maxlength="600" rows="3" required placeholder="what\'s on your mind?"></textarea></label>' +
         '<input class="np-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
-        '<button type="submit" class="np-send">Add note</button>' +
+        '<button type="submit" class="np-send">write note</button>' +
         '<p class="np-status" role="status"></p>' +
-        '<p class="np-fine">Notes are public.</p>' +
+        '<p class="np-fine">annotations are public.</p>' +
       '</form>' +
     '</div>';
   stage.appendChild(wrap);
