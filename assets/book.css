@@ -145,7 +145,7 @@ html.book-on, html.book-on body { height: 100%; overflow: hidden; }
 /* ---------- Notes: bookmark and thread ---------- */
 .bookmark {
   position: absolute; z-index: 5;
-  top: calc(var(--w) * 0.01);
+  top: calc(var(--w) * 0.04);
   right: calc(var(--w) * 0.05);
   display: inline-flex; align-items: center; gap: 0.35em;
   padding: 0.12em 0.65em 0.12em 0.5em;
