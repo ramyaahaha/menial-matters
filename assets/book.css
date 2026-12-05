@@ -147,14 +147,15 @@ html.book-on, html.book-on body { height: 100%; overflow: hidden; }
   position: absolute; z-index: 5;
   top: calc(var(--w) * 0.01);
   right: calc(var(--w) * 0.05);
-  display: inline-flex; align-items: center; gap: 0.4em;
-  padding: 0.2em 0.8em 0.2em 0.6em;
-  border: 1.5px solid #555; border-radius: 999px;
+  display: inline-flex; align-items: center; gap: 0.35em;
+  padding: 0.12em 0.65em 0.12em 0.5em;
+  border: 1px solid #555; border-radius: 999px;
   background: #f1f1f1; color: #333;
-  font: inherit; font-size: clamp(11px, calc(var(--w) * 0.034), 18px); line-height: 1.2;
+  font: inherit; font-size: clamp(10px, calc(var(--w) * 0.028), 15px); line-height: 1.2;
   cursor: pointer;
 }
-.bookmark svg { width: 1.1em; height: 1.1em; flex: none; }
+.bookmark svg { width: 1em; height: 1em; flex: none; }
+.bookmark::after { content: ""; position: absolute; inset: -12px -8px; } /* bigger invisible tap area */
 .bookmark:hover { background: #333; color: #f4f4f4; }
 .bookmark:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
 .bm-count { min-width: 1.5em; padding: 0 0.35em; border-radius: 999px; background: #333; color: #f4f4f4; font-size: 0.85em; text-align: center; }
