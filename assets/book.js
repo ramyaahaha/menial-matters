@@ -38,7 +38,7 @@
     if (kind === 'home' && id) history.replaceState(null, '', '#' + id);
   }
   function go(i) {
-    // plast page --> next entry
+    // past the last page of an entry: carry on with the next entry
     if (i >= sheets.length && kind === 'entry' && book.dataset.next) { location.href = book.dataset.next; return; }
     if (i >= 0 && i < sheets.length && i !== cur) show(i);
   }
@@ -47,7 +47,7 @@
     setTimeout(function () { book.classList.remove('instant'); }, 60);
   }
 
-  /* ---- contents adjustments ---- */
+  /* ---- home book: contents list and previews that always fit ---- */
   function fit(t) {
     var w = t.textContent.trim().split(/\s+/), k = w.length;
     while (k > 1 && t.scrollHeight > t.clientHeight + 1) {
@@ -73,7 +73,7 @@
     [].forEach.call(book.querySelectorAll('.preview .text'), fit);
   }
 
-  /* ---- adjustments ---- */
+  /* ---- entry book: the text flows into as many pages as it needs ---- */
   function mk(html) {
     var sh = document.createElement('section'); sh.className = 'sheet';
     sh.innerHTML = '<div class="clip"><div class="flow">' + html + '</div></div>';
@@ -101,7 +101,7 @@
     });
   }
 
-  /* ---- compile ---- */
+  /* ---- put it all together ---- */
   function finish(id, ratio) {
     sheets = [].slice.call(book.querySelectorAll('.sheet'));
     sheets.forEach(function (s, i) {
@@ -127,7 +127,7 @@
     return Promise.resolve(kind === 'home' ? buildHome() : buildEntry()).then(function () { finish(id, ratio); });
   }
 
-  /* ---- controls ---- */
+  /* ---- input: click, swipe, keys ---- */
   var down = null, swiped = false;
   stage.addEventListener('pointerdown', function (e) {
     if (e.target.closest('.np-wrap,.bookmark,.nav')) return;
@@ -166,12 +166,13 @@
   (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(function () { rebuild(); });
 })();
 
-/* ---------- Notes: a bookmark on each entry ---------- */
+/* ---------- Notes: a bookmark on each entry that opens a thread ---------- */
 (function () {
   var book = document.querySelector('.book[data-kind="entry"]');
   if (!book || !book.dataset.notes || !book.dataset.slug) return;
   var endpoint = book.dataset.notes, slug = book.dataset.slug, stage = book.parentNode;
   var notes = [], state = 'loading';
+  var PEN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>';
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -180,11 +181,13 @@
     return e;
   }
 
+  // every page gets its own bookmark, so it turns along with the page
   function addMarks() {
     [].forEach.call(book.querySelectorAll('.sheet'), function (s) {
       if (s.querySelector('.bookmark')) return;
       var m = el('button', 'bookmark');
       m.type = 'button'; m.setAttribute('aria-haspopup', 'dialog');
+      m.innerHTML = PEN + '<span class="bm-label">annotate her notes</span><span class="bm-count" hidden></span>';
       m.addEventListener('click', open);
       s.appendChild(m);
     });
@@ -201,7 +204,7 @@
       '<ul class="np-list" aria-live="polite"></ul>' +
       '<form class="np-form">' +
         '<label>Your name<input name="name" maxlength="40" autocomplete="nickname" placeholder="leave empty to stay anonymous"></label>' +
-        '<label>Your note<textarea name="note" maxlength="600" rows="3" required placeholder="Write something.."></textarea></label>' +
+        '<label>Your note<textarea name="note" maxlength="600" rows="3" required placeholder="what\'s on your mind?"></textarea></label>' +
         '<input class="np-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
         '<button type="submit" class="np-send">Add note</button>' +
         '<p class="np-status" role="status"></p>' +
@@ -218,12 +221,13 @@
   function render() {
     var n = notes.length;
     [].forEach.call(book.querySelectorAll('.bookmark'), function (m) {
-      m.textContent = n ? 'notes (' + n + ')' : 'notes';
-      m.setAttribute('aria-label', 'Notes on this entry' + (n ? ', ' + n + ' so far' : ''));
+      var c = m.querySelector('.bm-count');
+      if (c) { c.textContent = n || ''; c.hidden = !n; }
+      m.setAttribute('aria-label', 'Annotate her notes' + (n ? ', ' + n + ' so far' : ''));
     });
     list.textContent = '';
     if (state === 'error') { list.appendChild(el('li', 'np-empty', 'Could not load the notes right now.')); return; }
-    if (!n) { list.appendChild(el('li', 'np-empty', state === 'loading' ? 'Loading\u2026' : 'No notes yet. Be the first to leave one!')); return; }
+    if (!n) { list.appendChild(el('li', 'np-empty', state === 'loading' ? 'Loading\u2026' : 'No notes yet. Be the first to leave one.')); return; }
     notes.forEach(function (x) {
       var li = el('li'), d = new Date(x.when);
       li.appendChild(el('p', 'np-text', x.note));
