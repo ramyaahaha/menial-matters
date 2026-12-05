@@ -5,7 +5,7 @@
   var stage = book.parentNode, kind = book.dataset.kind, src = book.innerHTML;
   var sheets = [], cur = 0, lw = 0, lh = 0, timer;
 
-  
+  /* ---- controls ---- */
   function btn(cls, label, text, fn) {
     var b = document.createElement('button');
     b.type = 'button'; b.className = 'nav ' + cls;
@@ -17,7 +17,7 @@
   var live = document.createElement('p');
   live.className = 'sr'; live.setAttribute('aria-live', 'polite'); stage.appendChild(live);
 
- 
+  /* ---- turning pages ---- */
   function idx(id) {
     if (!id) return -1;
     for (var i = 0; i < sheets.length; i++) if (sheets[i].id === id) return i;
@@ -38,7 +38,7 @@
     if (kind === 'home' && id) history.replaceState(null, '', '#' + id);
   }
   function go(i) {
-   
+    // plast page --> next entry
     if (i >= sheets.length && kind === 'entry' && book.dataset.next) { location.href = book.dataset.next; return; }
     if (i >= 0 && i < sheets.length && i !== cur) show(i);
   }
@@ -47,7 +47,7 @@
     setTimeout(function () { book.classList.remove('instant'); }, 60);
   }
 
-
+  /* ---- contents adjustments ---- */
   function fit(t) {
     var w = t.textContent.trim().split(/\s+/), k = w.length;
     while (k > 1 && t.scrollHeight > t.clientHeight + 1) {
@@ -73,6 +73,7 @@
     [].forEach.call(book.querySelectorAll('.preview .text'), fit);
   }
 
+  /* ---- adjustments ---- */
   function mk(html) {
     var sh = document.createElement('section'); sh.className = 'sheet';
     sh.innerHTML = '<div class="clip"><div class="flow">' + html + '</div></div>';
@@ -100,6 +101,7 @@
     });
   }
 
+  /* ---- compile ---- */
   function finish(id, ratio) {
     sheets = [].slice.call(book.querySelectorAll('.sheet'));
     sheets.forEach(function (s, i) {
@@ -117,6 +119,7 @@
     if (i < 0 && kind === 'home') i = idx(location.hash.slice(1));
     if (i < 0) i = ratio ? Math.round(ratio * (sheets.length - 1)) : 0;
     lw = book.clientWidth; lh = book.clientHeight;
+    document.dispatchEvent(new Event('book:built'));
     jump(i);
   }
   function rebuild(id, ratio) {
@@ -124,7 +127,7 @@
     return Promise.resolve(kind === 'home' ? buildHome() : buildEntry()).then(function () { finish(id, ratio); });
   }
 
-
+  /* ---- controls ---- */
   var down = null, swiped = false;
   stage.addEventListener('pointerdown', function (e) {
     if (e.target.closest('.np-wrap,.bookmark,.nav')) return;
@@ -163,7 +166,7 @@
   (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(function () { rebuild(); });
 })();
 
-
+/* ---------- Notes: a bookmark on each entry ---------- */
 (function () {
   var book = document.querySelector('.book[data-kind="entry"]');
   if (!book || !book.dataset.notes || !book.dataset.slug) return;
@@ -177,9 +180,17 @@
     return e;
   }
 
-  var mark = el('button', 'bookmark');
-  mark.type = 'button'; mark.setAttribute('aria-haspopup', 'dialog');
-  stage.appendChild(mark);
+  function addMarks() {
+    [].forEach.call(book.querySelectorAll('.sheet'), function (s) {
+      if (s.querySelector('.bookmark')) return;
+      var m = el('button', 'bookmark');
+      m.type = 'button'; m.setAttribute('aria-haspopup', 'dialog');
+      m.addEventListener('click', open);
+      s.appendChild(m);
+    });
+    render();
+  }
+  document.addEventListener('book:built', addMarks);
 
   var wrap = el('div', 'np-wrap'); wrap.hidden = true;
   wrap.innerHTML =
@@ -190,7 +201,7 @@
       '<ul class="np-list" aria-live="polite"></ul>' +
       '<form class="np-form">' +
         '<label>Your name<input name="name" maxlength="40" autocomplete="nickname" placeholder="leave empty to stay anonymous"></label>' +
-        '<label>Your note<textarea name="note" maxlength="600" rows="3" required placeholder="Write something"></textarea></label>' +
+        '<label>Your note<textarea name="note" maxlength="600" rows="3" required placeholder="Write something.."></textarea></label>' +
         '<input class="np-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
         '<button type="submit" class="np-send">Add note</button>' +
         '<p class="np-status" role="status"></p>' +
@@ -206,11 +217,13 @@
 
   function render() {
     var n = notes.length;
-    mark.textContent = n ? 'notes (' + n + ')' : 'notes';
-    mark.setAttribute('aria-label', 'Notes on this entry' + (n ? ', ' + n + ' so far' : ''));
+    [].forEach.call(book.querySelectorAll('.bookmark'), function (m) {
+      m.textContent = n ? 'notes (' + n + ')' : 'notes';
+      m.setAttribute('aria-label', 'Notes on this entry' + (n ? ', ' + n + ' so far' : ''));
+    });
     list.textContent = '';
     if (state === 'error') { list.appendChild(el('li', 'np-empty', 'Could not load the notes right now.')); return; }
-    if (!n) { list.appendChild(el('li', 'np-empty', state === 'loading' ? 'Loading\u2026' : 'No notes yet. Be the first to leave one.')); return; }
+    if (!n) { list.appendChild(el('li', 'np-empty', state === 'loading' ? 'Loading\u2026' : 'No notes yet. Be the first to leave one!')); return; }
     notes.forEach(function (x) {
       var li = el('li'), d = new Date(x.when);
       li.appendChild(el('p', 'np-text', x.note));
@@ -232,9 +245,12 @@
     wrap.hidden = false; book.inert = true; panel.focus();
     if (state === 'error') { state = 'loading'; render(); load(); }
   }
-  function close() { wrap.hidden = true; book.inert = false; mark.focus(); }
+  function close() {
+    wrap.hidden = true; book.inert = false;
+    var m = book.querySelector('.sheet:not([inert]) .bookmark') || book.querySelector('.bookmark');
+    if (m) m.focus();
+  }
 
-  mark.addEventListener('click', open);
   wrap.querySelector('.np-close').addEventListener('click', close);
   wrap.querySelector('.np-backdrop').addEventListener('click', close);
   document.addEventListener('keydown', function (e) {
