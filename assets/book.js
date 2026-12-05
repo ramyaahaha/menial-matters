@@ -187,7 +187,7 @@
       if (s.querySelector('.bookmark')) return;
       var m = el('button', 'bookmark');
       m.type = 'button'; m.setAttribute('aria-haspopup', 'dialog');
-      m.innerHTML = PEN + '<span class="bm-label">annotate</span><span class="bm-count" hidden></span>';
+      m.innerHTML = PEN + '<span class="bm-label"></span><span class="bm-count" hidden></span>';
       m.addEventListener('click', open);
       s.appendChild(m);
     });
