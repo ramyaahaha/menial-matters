@@ -3,7 +3,7 @@ description: "notes and dispatches from my brain"
 lang: en
 
 baseurl: "/menial-matters"
-
+notes_endpoint: "https://script.google.com/macros/s/AKfycbxt2hJCyrYu5uyb5xmOuL9WwM9plz3uWK4YcZKzm-2CfDO__XrW78_k-wo9EKOApTTl/exec"
 cover_title: "Ramya and her menial matters.."
 
 book_order: oldest
@@ -21,6 +21,8 @@ defaults:
       type: "posts"
     values:
       layout: post
+      
+
 
 exclude:
   - README.md
