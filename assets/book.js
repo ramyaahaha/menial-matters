@@ -190,7 +190,7 @@
       '<ul class="np-list" aria-live="polite"></ul>' +
       '<form class="np-form">' +
         '<label>Your name<input name="name" maxlength="40" autocomplete="nickname" placeholder="leave empty to stay anonymous"></label>' +
-        '<label>Your note<textarea name="note" maxlength="600" rows="3" required placeholder="Write something kind"></textarea></label>' +
+        '<label>Your note<textarea name="note" maxlength="600" rows="3" required placeholder="Write something"></textarea></label>' +
         '<input class="np-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
         '<button type="submit" class="np-send">Add note</button>' +
         '<p class="np-status" role="status"></p>' +
