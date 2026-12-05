@@ -17,15 +17,17 @@ understanding it and experiencing it, that ‘liking someone’ never felt impor
 But you, you’ve made me re-consider, re-define and re-learn my own agendas of being.
 
 Partly, I believe because I put ‘Love’, to test, a lot. And I don’t wanna be doing that. 
-In the process of figuring that out for myself, I observed we never put “liking something" to test, do we? I like mangoes, do I ever ask myself why? No. I can surely tell you what I like about mangoes
-and what I look for when buying mangoes, but never why I like mangoes. Sure, they’re sweet and there’s romance to them being seasonal adding to the thrill of it. But all of this is just to try and make sense of the feeling of liking mangoes. But never the
-real underlying rootsy reasons so as to why I like mangoes. 
 
-The truth of it is, I never cared enough to get into why I like mangoes so much? Because again, we don’t put our likes to test, as much as we put our love and passion to test.
+In the process of figuring that out for myself, I observed maybe we never put “liking something" to test, do we? 
+
+I like mangoes, do I ever ask myself why? No. I can surely tell you what I like about mangoes and what I look for when buying mangoes, but never why I like mangoes. Sure, they’re sweet and there’s romance to them being seasonal adding to the thrill of it. But all of this is just to try and make sense of the feeling of liking mangoes. But never the real underlying rootsy reasons so as to why I like mangoes. 
+
+The truth of it is, I never cared enough yet to get into why I like mangoes so much? Because again, we don’t put our likes to test, as much as we put our love and passion to test.
 
 And that’s why I “like” you.
 
 Here’s a bunch of things I like about you, which I’d choose, time and again, very selfishly, as a practice and an act of loving you:
+
 1. I like the way, a particular way you’re funny. I like your jokes, even the ones that don’t land for the broader audience.
 2. I like the way you speak of and describe experiences.
 3. I like this very humanly blend of open book but mysterious character you have, or put to place. There’s a subtle seduction in pursuing it.
@@ -38,7 +40,7 @@ Here’s a bunch of things I like about you, which I’d choose, time and again,
 10. I like how you explain things, and musical notes and octaves that I don’t understand.
 11. I like how you smoke
 12. I like how your body shrinks when you’re humbled. It’s beautiful to see a jacked boy like you be humbled by idk, anything.
-13. I like how vast you are.
+13. I like how versatile you are.
 14. I like how you are, around and in presence of your friends.
 15. I like how you speak of your family.
 16. I like that you’re  (sometimes) smarter than me
@@ -47,7 +49,7 @@ Here’s a bunch of things I like about you, which I’d choose, time and again,
 19. I like how all my senses and defenses surrender the moment I look into those eyes of yours. And so, for auto rides, and across table conversations I want my defenses to be up, I like how it’s a survival instinct to not look into your eyes.
 20. I like how you like holding hands
 21. I like how you expect me to be in your presence and not want you.
-22. I like how you ask me to look at you and not see you.
+22. I like how you ask me to look at you and not see you
 23. I like your company
 
 There’s an intimacy to knowing that we’re orbiting in the same emotional weather, achingly slow and that’s the best part about it. I keep thinking about how I am over you, and the 2-week thing that we had going on and I am. But then these moments, where the Scientist plays in the
