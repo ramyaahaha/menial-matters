@@ -25,7 +25,7 @@ Insert the thing Keyuri’s friend had written in lockdown.
 
 ---
 
-@Wren and Martin,
+@____,,
 
 A while since before my exit, I naturally felt like letting go the subconscious need to control everything, especially with respect to experiences pertaining to and involving another person. Precisely, the last time I wrote to you in my diary I believe. Life’s so beautiful when you give up that urge to take or have control. I am not in love with you, the way I viewed myself to be. I love you, but more than that and very simply, I am (very) seduced by you and your being. And I am not mature enough in writing to be able to put into words, the thoughts’ still very abstract, but it makes so much sense. Everything, till here, makes so much sense. And very selfishly, I like it. Somewhere in this process of being seduced, I internalized it, and now I am seduced by my own existence and how I occupy space and experience time.  
 
