@@ -17,7 +17,7 @@
   var live = document.createElement('p');
   live.className = 'sr'; live.setAttribute('aria-live', 'polite'); stage.appendChild(live);
 
-  
+ 
   function idx(id) {
     if (!id) return -1;
     for (var i = 0; i < sheets.length; i++) if (sheets[i].id === id) return i;
@@ -46,7 +46,8 @@
     book.classList.add('instant'); show(i); void book.offsetWidth;
     setTimeout(function () { book.classList.remove('instant'); }, 60);
   }
-  
+
+
   function fit(t) {
     var w = t.textContent.trim().split(/\s+/), k = w.length;
     while (k > 1 && t.scrollHeight > t.clientHeight + 1) {
@@ -123,9 +124,12 @@
     return Promise.resolve(kind === 'home' ? buildHome() : buildEntry()).then(function () { finish(id, ratio); });
   }
 
-  /* ---- input: click, swipe, keys ---- */
+
   var down = null, swiped = false;
-  stage.addEventListener('pointerdown', function (e) { down = { x: e.clientX, y: e.clientY }; swiped = false; });
+  stage.addEventListener('pointerdown', function (e) {
+    if (e.target.closest('.np-wrap,.bookmark,.nav')) return;
+    down = { x: e.clientX, y: e.clientY }; swiped = false;
+  });
   stage.addEventListener('pointerup', function (e) {
     if (!down) return;
     var dx = e.clientX - down.x, dy = e.clientY - down.y; down = null;
@@ -139,6 +143,7 @@
   });
   addEventListener('keydown', function (e) {
     if (e.altKey || e.ctrlKey || e.metaKey) return;
+    if (e.target.closest('input,textarea,select') || document.querySelector('.np-wrap:not([hidden])')) return;
     if (e.key === 'ArrowRight' || e.key === 'PageDown') go(cur + 1);
     else if (e.key === 'ArrowLeft' || e.key === 'PageUp') go(cur - 1);
     else if (e.key === 'Home') go(0);
@@ -156,4 +161,113 @@
   });
 
   (document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve()).then(function () { rebuild(); });
+})();
+
+
+(function () {
+  var book = document.querySelector('.book[data-kind="entry"]');
+  if (!book || !book.dataset.notes || !book.dataset.slug) return;
+  var endpoint = book.dataset.notes, slug = book.dataset.slug, stage = book.parentNode;
+  var notes = [], state = 'loading';
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    return e;
+  }
+
+  var mark = el('button', 'bookmark');
+  mark.type = 'button'; mark.setAttribute('aria-haspopup', 'dialog');
+  stage.appendChild(mark);
+
+  var wrap = el('div', 'np-wrap'); wrap.hidden = true;
+  wrap.innerHTML =
+    '<div class="np-backdrop"></div>' +
+    '<div class="notes-panel" role="dialog" aria-modal="true" aria-labelledby="np-title" tabindex="-1">' +
+      '<div class="np-head"><h2 id="np-title">Notes on this entry</h2>' +
+      '<button type="button" class="np-close" aria-label="Close notes">\u00d7</button></div>' +
+      '<ul class="np-list" aria-live="polite"></ul>' +
+      '<form class="np-form">' +
+        '<label>Your name<input name="name" maxlength="40" autocomplete="nickname" placeholder="leave empty to stay anonymous"></label>' +
+        '<label>Your note<textarea name="note" maxlength="600" rows="3" required placeholder="Write something kind"></textarea></label>' +
+        '<input class="np-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">' +
+        '<button type="submit" class="np-send">Add note</button>' +
+        '<p class="np-status" role="status"></p>' +
+        '<p class="np-fine">Notes are public.</p>' +
+      '</form>' +
+    '</div>';
+  stage.appendChild(wrap);
+  var panel = wrap.querySelector('.notes-panel'), list = wrap.querySelector('.np-list'),
+      form = wrap.querySelector('.np-form'), status = wrap.querySelector('.np-status'),
+      send = wrap.querySelector('.np-send');
+
+  function say(msg) { status.textContent = msg; }
+
+  function render() {
+    var n = notes.length;
+    mark.textContent = n ? 'notes (' + n + ')' : 'notes';
+    mark.setAttribute('aria-label', 'Notes on this entry' + (n ? ', ' + n + ' so far' : ''));
+    list.textContent = '';
+    if (state === 'error') { list.appendChild(el('li', 'np-empty', 'Could not load the notes right now.')); return; }
+    if (!n) { list.appendChild(el('li', 'np-empty', state === 'loading' ? 'Loading\u2026' : 'No notes yet. Be the first to leave one.')); return; }
+    notes.forEach(function (x) {
+      var li = el('li'), d = new Date(x.when);
+      li.appendChild(el('p', 'np-text', x.note));
+      li.appendChild(el('p', 'np-by', '\u2014 ' + (x.name || 'Anonymous') +
+        (isNaN(d) ? '' : ', ' + d.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }))));
+      list.appendChild(li);
+    });
+    list.scrollTop = list.scrollHeight;
+  }
+
+  function load() {
+    fetch(endpoint + (endpoint.indexOf('?') < 0 ? '?' : '&') + 'post=' + encodeURIComponent(slug), { cache: 'no-store' })
+      .then(function (r) { return r.json(); })
+      .then(function (d) { notes = d.notes || []; state = 'ready'; render(); })
+      .catch(function () { state = 'error'; render(); });
+  }
+
+  function open() {
+    wrap.hidden = false; book.inert = true; panel.focus();
+    if (state === 'error') { state = 'loading'; render(); load(); }
+  }
+  function close() { wrap.hidden = true; book.inert = false; mark.focus(); }
+
+  mark.addEventListener('click', open);
+  wrap.querySelector('.np-close').addEventListener('click', close);
+  wrap.querySelector('.np-backdrop').addEventListener('click', close);
+  document.addEventListener('keydown', function (e) {
+    if (wrap.hidden) return;
+    if (e.key === 'Escape') { close(); return; }
+    if (e.key === 'Tab') {
+      var f = panel.querySelectorAll('button,input:not(.np-hp),textarea'), first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && (document.activeElement === first || document.activeElement === panel)) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = form.elements['name'].value.trim(), note = form.elements['note'].value.trim();
+    if (!note) { say('Please write a note first.'); return; }
+    var last = 0; try { last = +localStorage.getItem('notes-last') || 0; } catch (x) {}
+    if (Date.now() - last < 20000) { say('Please wait a few seconds before sending another note.'); return; }
+    send.disabled = true; say('Sending\u2026');
+    fetch(endpoint, {
+      method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+      body: JSON.stringify({ post: slug, name: name, note: note, website: form.elements['website'].value })
+    })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (!res.ok) throw new Error(res.error);
+        notes.push({ when: new Date().toISOString(), name: name || 'Anonymous', note: note });
+        state = 'ready'; render(); form.elements['note'].value = ''; say('Added. Thank you!');
+        try { localStorage.setItem('notes-last', String(Date.now())); } catch (x) {}
+      })
+      .catch(function () { say('Sorry, that did not go through. Please try again in a little while.'); })
+      .then(function () { send.disabled = false; });
+  });
+
+  render(); load();
 })();
