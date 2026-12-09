@@ -63,7 +63,6 @@ To know and realise that I am a part of something _“objectively”_ wonderful 
 
 ![](/menial-matters/assets/images/twins.png){: .center}
 
-
-Incase you want to spot the twins next time you look up in the night, they're seen next to Orion, which can be easily spotted wit the three belt stars.
+Incase you want to spot the twins next time you look up in the night, they're seen next to Orion, which can be easily spotted with his three belt stars.
 
 
