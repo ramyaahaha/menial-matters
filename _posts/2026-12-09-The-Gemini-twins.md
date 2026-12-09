@@ -24,12 +24,12 @@ Natasha and I have borrowed interests and themes of life and living, a lot, from
 
 ------
 
-I have had the good luck of spotting the Gemini twins in sky, as well as on the Earth. 
+I have had the good luck of spotting the Gemini twins in sky, as well as here, on Earth. 
 They’re named Dev and Yati now. 
 
 --
 
-Dev and Yati are my seniors from office. I had seen them on the floor the very first day of my internship. In my 1.5 years of working there, I have seen Yati in office at most 5 times. Yati wouldn’t ever be around in office without Dev. 
+Dev and Yati are my seniors from office. I had seen them on the floor on the very first day of my internship. In my 1.5 years of working there, I have seen Yati in office at most 5 times. Yati wouldn’t ever be around in office without Dev. 
 
 They dress the same. That’s not to say that they don’t have a taste or an aesthetic of their own. They’d both wear a round neck sweater over a shirt in office, always over denim pants, and Dev sometimes over formal pants. Tank tops at home and t-shirts/sweat shirts over straight jeans when they’re in third spaces. 
 
