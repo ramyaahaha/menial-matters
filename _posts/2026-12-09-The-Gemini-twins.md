@@ -59,5 +59,10 @@ Vir das had said “Happiness watched is greater than happiness lived”. And I 
 
 Seeing them has made my own experience of being one of the twins even grander. 
 
-To know and realise that I am a part of something _“objectively”_ wonderful and mystical does make me feel like the universe’s favorite child.   
+To know and realise that I am a part of something _“objectively”_ wonderful and mystical does make me feel like the universe’s favorite child.  
+
+<img width="858" height="622" alt="image" src="https://github.com/user-attachments/assets/a9a11c95-1285-43df-958d-3833fd9e490f" />
+
+incase, you want to spot the twins next time you look up, they're seen next to Orion, which can be easily spotted in the sky with the the three belt stars.
+
 
