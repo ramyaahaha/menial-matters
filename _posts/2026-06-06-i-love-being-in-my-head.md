@@ -55,8 +55,6 @@ the highest point represents the average, and the data tapers off symmetrically 
 
 This is not a confirmation bias situation, because Bell curve’s here for my rescue. All of what I have attempted to explain and make sense of above, seems to me universally true, because I can fit it into a bell curve. It’s an integrable function. Parallels between probability density – observed values and extent of giving up control – time are pretty natural to me. And another point for, mathematics is the language of the universe.
 
-image: /assets/images/bell-curve.png{: .center}
-
-![](/menial-matters/assets/images/bell-curve.png){: .center}
+![](/menial-matters/assets/images/twins.png){: .center}
 
 Seduction manifests as change, and as possibility. 
