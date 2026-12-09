@@ -41,7 +41,7 @@ There’s a lot more other mundane and ordinary things similar, in and about the
 
 _**The Theseus Paradox**_
 
-Also known as the Ship of Theseus – A philosophical paradox that attempts to inquire if something remains the same when all its individual parts are gradually replaced. At what point does it cease to be what it once was? Does its identity lie in its original components or in the continuity of its existence?
+Also known as the _Ship of Theseus_ is a philosophical paradox that attempts to inquire if something remains the same when all its individual parts are gradually replaced. At what point does it cease to be what it once was? Does its identity lie in its original components or in the continuity of its existence?
 
 I haven’t known each of them individually, outside of each other to tell you about how they’ve changed or synced with each other, but witnessing them has made me think about the paradox. 
 
