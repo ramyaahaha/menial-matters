@@ -9,11 +9,13 @@ Castor and Pollux, also known as the Gemini twins or the Dioscuri. Born to diffe
 
 They had faced various battles together, in one of which Castor was killed. Pollux, the son of Zeus, unable to bear the thought of an eternity without Castor, pleaded Zeus to bring him back to life so they could live on together.
 
-Moved by his devotion, Zeus agreed to make them both immortals only if they agreed to spend half of their time on Earth and the other half in the heaves, amongst the stars.
+Moved by his devotion, Zeus agreed to make them both immortals only if they agreed to spend half of their time on Earth and the other half in the heavens, amongst the stars.
 
 ------
 
-On my birthday last year, my soulmate who’s called Natasha here on planet Earth, wrote me a letter, in a night sky themed greeting card. She wrote about how she had learned about the Gemini twins and how we were no different than them. We’re meant and destined to spend our lives with each other in all shapes and forms. 
+On my birthday last year, my soulmate who’s called Natasha here on planet Earth, wrote me a letter, in a night sky themed greeting card.
+
+She had written about how she had learned about the Gemini twins and how we were no different than them. We’re meant and destined to spend our lives with each other in all shapes and forms. 
 Having another living human being say that to you, in a place not your deathbed, at a point far away from death, in a very ordinary moment does something very experientially humble and inexplicable to you. 
 
 I am blessed enough to have experienced that fleeting moment in full sobriety.
