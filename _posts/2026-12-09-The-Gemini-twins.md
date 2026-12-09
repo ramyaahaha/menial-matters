@@ -55,7 +55,7 @@ What I was (and still am) witnessing, and what I was (and still am) a part of wa
 
 ------
 
-Vir das had said “Happiness watched is greater than happiness lived”. And I couldn’t agree more. There is indeed a certain kind of joy in recognising and witnessing something you’ve experienced in a space outside of your being. 
+Vir das had said “Happiness watched is greater than happiness lived”. And I couldn’t agree more. There is indeed a certain kind of joy in recognising and witnessing something you’ve experienced, in a space outside of your being. 
 
 Seeing them has made my own experience of being one of the twins even grander. 
 
