@@ -61,8 +61,8 @@ Seeing them has made my own experience of being one of the twins even grander.
 
 To know and realise that I am a part of something _“objectively”_ wonderful and mystical does make me feel like the universe’s favorite child.  
 
-image: /assets/images/twins.png
-{: .center}
+image: /assets/images/twins.png{: .center}
+
 
 Incase you want to spot the twins next time you look up in the night, they're seen next to Orion, which can be easily spotted wit the three belt stars.
 
