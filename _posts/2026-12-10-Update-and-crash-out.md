@@ -34,9 +34,9 @@ The issue isn't progress itself; it's the ownership of progress, the narratives 
 
 What was different when we realized that the sky or the universe wasn't revolving the Earth, was that there were scriptures, religious communities and our own narrow sighted observations telling us what to believe in instead.  Now that doesn't shake or blow up a belief system(s) as recklessly. Maybe because Copernicus, Galileo and multiple others who came after were challenging an established understanding of the world through inquiry, observation, and evidence. They weren't asking humanity to surrender its agency to them in exchange for a future they couldn't fully explain. 
 
-What, then, do the critics have to say to Zuckerberg and Altman, who don't have all the answers either, but are nevertheless in positions to fundamentally reshape the world with technologies whose consequences we barely understand? 
+What, then, do the we have to say to Zuckerberg and Altman, who don't have all the answers either, but are nevertheless in positions to fundamentally reshape the world with technologies whose consequences we barely understand? 
 
-What does accountability look like in this scenario? The scenario where the people who are in positions of power to determine the fate of billions of people are also the ones defining how each one of us in that billion think, what we desire, what we fear, what we consider meaningful, and what we come to expect from being human?
+What does accountability look like in this scenario? The scenario where the few people who are in positions of power to determine the fate of billions of people are also the ones defining how we (the individual constituents of the same billion) think, what we desire, what we fear, what we consider meaningful, and what we come to expect from being human?
 
 Why are we so fucking good at asking what technology can/cannot do, debating its capabilities in every meeting and conversation but considerably less interested and capable of asking who gets to decide what it should do, for whom, and at whose expense.
 
