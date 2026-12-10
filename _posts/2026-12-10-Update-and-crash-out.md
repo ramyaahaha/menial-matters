@@ -27,7 +27,7 @@ They framed narratives rather than examining their own role in the changing envi
 
 Narratives are framed and put forth as the ultimate virtue. That was the to the world outside of our skin. We’re headed toward the same plot in the world inside of our skin.
 
-Technological transformation, in itself, is inevitable and perhaps also even necessary. There's nothing inherently wrong with progress or with the idea of something fundamentally reshaping the way we live. The issue isn't progress itself; it's the ownership of progress, the narratives used to justify it. The fact that decisions with consequences for all of humanity are being maneuvered by a very limited number of people (mostly also men), let alone institutions.
+Technological transformation, in itself, is inevitable and perhaps also even necessary. There's nothing inherently wrong with progress (atleast that's what I tell myself within this frame of corporations and context I grew up in; to think otherwise seems "too radical" to me right now, so we'll save that for later) or with the idea of something fundamentally reshaping the way we live. The issue isn't progress itself; it's the ownership of progress, the narratives used to justify it. The fact that decisions with consequences for all of humanity are being maneuvered by a very limited number of people (mostly also men), let alone institutions.
 
 ---
 
