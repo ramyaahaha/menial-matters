@@ -1,6 +1,6 @@
 ---
 title: Crash out?
-preview: 20
+preview: 18
 
 ---
 
@@ -15,11 +15,12 @@ He’s smart about it. Like always. It's always been his thing, to be optimal.
 I don’t have much to say on that I guess.
 
 ---
+
 AI or AGI or any piece of technology for that matter is not our enemy as much as these people who run these tech giants are. 
 
-OpenAI recently put out solutions to hundreds of math problems that researchers had spent their entire lives and careers solving. One day they woke up, and all of that was probably for nothing. The mathocalypse. This isn’t as simple as “find another problem to solve” and make a career out of that, not for me atleast. 
+OpenAI recently put out solutions to hundreds of math problems that researchers had spent their entire lives and careers solving. One day they woke up, and all of that was work was for nothing. The mathocalypse. This isn’t as simple as "find another problem to solve” and make a career out of that, it's research, not for me atleast. 
 
-A lifetime or even decades worth of work to say the least being wasted like that, and your competitor a big tech company who did all of that probably as side quest while wanting to make more money, I can’t imagine how small those mathematicians must’ve felt.
+Seeing a a lifetime or even decades worth of work to say the least, your work, a community's work go to waste like that, while the competitor being a big tech company who did all of that probably as side quest while wanting to be train their models better and make more money; must've made those mathematicians feel so - small.
 
 It’s a pattern. Decades ago, right before climate change became a hot topic or a concern, the oil industry really worked their asses off to convince humanity that Earth, and the nature around us was and is our ultimate biggest adversary. The definition of the word “development” that they put forth, is even super relevant till today. The same definition is being used by my government to call locals protesting construction of dams as anti-nationals, and me who supports them radically woke.
 
@@ -27,7 +28,17 @@ They framed narratives rather than examining their own role in the changing envi
 
 Narratives are framed and put forth as the ultimate virtue. That was the to the world outside of our skin. We’re headed toward the same plot in the world inside of our skin.
 
-Technological transformation, in itself, is inevitable and perhaps also even necessary. There's nothing inherently wrong with progress (atleast that's what I tell myself within this frame of corporations and context I grew up in; to think otherwise seems "too radical" to me right now, so we'll save that for later) or with the idea of something fundamentally reshaping the way we live. The issue isn't progress itself; it's the ownership of progress, the narratives used to justify it. The fact that decisions with consequences for all of humanity are being maneuvered by a very limited number of people (mostly also men), let alone institutions.
+Technological transformation, in itself, is inevitable and perhaps also even necessary. There's nothing inherently wrong with progress (atleast that's what I tell myself within this frame of corporations and context I grew up in; to think otherwise seems "too radical" to me at the moment). Nothing wrong with with the idea of something fundamentally reshaping the way we live. I happened centuries ago too, when we found out that Earth isn't the center of the universe. 
+
+The issue isn't progress itself; it's the ownership of progress, the narratives used to justify it. The fact that decisions with consequences for all of humanity are being maneuvered by a very limited number of people (mostly also men), let alone institutions.
+
+What was different when we realized that the sky or the universe wasn't revolving the Earth, was that there were scriptures, religious communities and our own narrow sighted observations telling us what to believe in instead. It's hard to believe that that doesn't shake or blow up a belief system(s) as recklessly. Maybe because Copernicus, Galileo and multiple others who came after were challenging an established understanding of the world through inquiry, observation, and evidence. They weren't asking humanity to surrender its agency to them in exchange for a future they couldn't fully explain. 
+
+What, then, do the critics have to say to Zuckerberg and Altman, who don't have all the answers either, but are nevertheless in positions to fundamentally reshape the world with technologies whose consequences we barely understand? 
+
+What does accountability look like in this scenario? The scenario where the people who are in positions of power to determine the fate of billions of people are also the ones defining how each one of us in that billion think, what we desire, what we fear, what we consider meaningful, and what we come to expect from being human?
+
+Why are we so fucking good at asking what technology can/cannot do, debating its capabilities in every meeting and conversations but considerably less interested and capable of asking who gets to decide what it should do, for whom, and at whose expense.
 
 ---
 
@@ -72,10 +83,6 @@ It does no harm? I don’t know about others, maybe I have a skill issue here bu
 Irrelevance is so much more helplessly frustrating and infuriating than any other form of dependence. 
 
 Sam Altman recently said that ‘they’ see and aim to make a future where intelligence a purchasable resource; a utility electricity or water. And it seemed to me a dumb pitch a to be true a few months in the future until I caught myself not knowing how to think when the “Upgrade to Pro” popped up in my Claude chat. 
-
-Yuval Noah Harrari was right when he said we barely have time to figure out our purpose. 
-
-“_This may sound overambitious, but Homo sapiens cannot wait. Philosophy, religion and science are all running out of time. People have debated the meaning of life for thousands of years. We cannot continue this debate indefinitely. The looming ecological crisis, the growing threat of weapons of mass destruction, and the rise of new disruptive technologies will not allow it. Perhaps most importantly, artificial intelligence and biotechnology are giving humanity the power to reshape and reengineer life. Very soon somebody will have to decide how to use this power – based on some implicit or explicit story about the meaning of life. Philosophers are very patient people, but engineers are far less patient, and investors are the least patient of all. If you don’t know what to do with the power to engineer life, market forces will not wait a thousand years for you to come up with an answer. The invisible hand of the market will force upon you its own blind reply. Unless you are happy to entrust the future of life to the mercy of quarterly revenue reports, you need a clear idea what life is all about._”
 
 Human intelligence and human stupidity are two sides of the same coin. 
 
