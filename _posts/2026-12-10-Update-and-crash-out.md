@@ -80,3 +80,5 @@ Human intelligence and human stupidity are two sides of the same coin.
 
 And if they’re going to invest in redoing, redefining and optimizing intelligence, which in my opinion is a limited exhaustive resource, I will happily; also probably as an act of rebel rely on stupidity; seems to be abundant anyway.
 
+PS: I am on page number 25/370 of a book today, this crashout is a result of thoughts that lingered in my mind as I sat and read the book. I wonder if an AI summary of the book that Google pushed onto the first tab when I googled the book name, that i read in two minutes to be very generous, would've led me to be so infuriated? and at the bottom of it all, be this human while at it? 
+
