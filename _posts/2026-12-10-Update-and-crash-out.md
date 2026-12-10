@@ -53,6 +53,7 @@ But maybe I am thinking too much, maybe all I need is a job so that none of this
 
 So, I open my book, give a test and ask ChatGPT how I can think better to solve a similar question in the future and what my approach should be? Give it my exam response and ask it to tell me where and what I lack and how I can get better at it. It tells me exactly what I should be doing, I do 40%-70% what it asks me to do depending on my mood that day and how much I agree with what it said. It’s not the same as having a teacher around, telling me how to get better at what I am trying to do. It is again a heart crumbling-ly dumb attempt at reducing the multi-fold experience of learning into something smaller than what it is. But I am the one to blame here, why am I using ChatGPT when I can just text my professor? 
 
+
 **AI overview and summary – of research papers and BOOKS**
 
 I think this is what aches my heart the most. AI overview of the book? The summary? To optimize the “process”? 
