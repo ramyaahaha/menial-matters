@@ -50,7 +50,9 @@ _If we skip the encounter, there’s no way for us know what we would’ve after
 
 ---
 
-I truly understand and get why artists, painters, film makers, writers, cartoonists, screen play writers are all fucking frustrated and infuriated. How dare you steal from us and then disregard the essence of engagement as human beings, all while you lose sight of your own moral compass, then fucking repackage it, and sell the whole exercise as the ultimate virtue of progress?
+I truly understand and get why artists, painters, film makers, writers, cartoonists, screen play writers are all fucking frustrated and infuriated. 
+
+How dare you steal from us and then disregard the essence of engagement as human beings, all while you lose sight of your own moral compass, then fucking repackage it, and sell the whole exercise as the ultimate virtue of progress?
 
 We’re trying to replicate human expression and engagement all while treating the building blocks of that experience as inefficient and something to be "optimized"? 
 
