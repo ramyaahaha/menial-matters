@@ -19,25 +19,27 @@ The process isn't separate from the outcome, it is very well a part of it.
 
 An AI summary can tell us that a character is morally ambiguous but we shouldn’t be replacing it for the experience of spending 200 pages disliking a character, only to realize that my own moral framework was perhaps insufficient to understand them. The “process” doesn't just influence our interpretation of a story. It actively creates it.
 
-An AI overview of the book, which is just a gist of the whole piece makes the “process” easier, faster and less mechanical so _you_ or _we_ can put our time to doing the better more intelligent aspects of the process like “thinking”. 
+An AI overview of the book, which by definition is just a gist of the whole piece - isn't isn't fast forwarding the process as it was meant to, it's skipping it all together. So _you_ or _we_ can put our time to doing the better more intelligent aspects of the process like “thinking”.
 
 That’s absolutely idiotic and flawed logic. 
+
+Thinking happens while we're doing the work. Most times it happens because we're doing the work.
 
 An intern only gets better at what they’re doing because of the mundane things. 
 "Thinking" always happens during the mundane parts of a process. It is these mundane parts that build one’s intuition enabling them to “think” better and higher. 
 
 The narrative of “efficiency” being pitched to us is naive. And “utility” seems to be the ultimate metric for it all. To disregard and dismiss the contribution of the mundane parts of any process is a labelling it as “inefficient” is a very annoyingly naïve cultural mistake to make. 
 
-There’s a difference between knowing what to think about something and having thought about it yourself; even if the conclusions are exactly the same. 
-
-Thinking happens while we're doing the work. Most times it happens because we're doing the work.
+There’s a difference between knowing what to think about something and having thought about it yourself; even if the conclusions are exactly the same. It's not just about the premise and conclusion, or even just the approach to conclusion, but so much more about what that engagement reinforces within onself.
 
 What's the harm they ask? 
 
 I don’t know about others, maybe I have a skill issue here but I have seen it slowly incapacitate me of my own patience and willingness to participate in the “process”. 
-It’s just a dumb attempt at making the reading experience one dimensional when it simply isn’t. Or maybe it’s not even a targeted attempt? I am to blame for picking convenience despite ranting about the importance of the experience here. And what’s frustrating is that they’re succeeding at making me feel this weak. 
+Maybe it’s not even a targeted attempt. Again, I am to blame for picking convenience despite ranting about the importance of the experience here.
 
-I’ve tried looking into why I feel so weak. It is the unfortunate realization that when we outsource the process of engaging with something, we’re not just outsourcing the effort and inconvenience but also the opportunity to surprise and find ourselves. 
+And what’s frustrating is that they’re succeeding at making me feel this weak. 
+
+I’ve tried looking into why I feel so weak. It is the fortunate or unfortunate realization that when we outsource the process of engaging with something, we’re not just outsourcing the effort and inconvenience but also the opportunity to surprise and find ourselves in it. That's what engagement has always been about.
 
 When we do a thing, the thing also does something to us. Newton’s third law.
 
