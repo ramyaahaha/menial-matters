@@ -11,7 +11,7 @@ What process? The process via which my opinions, thoughts and ___ are formed in 
 
 Influenced by every instance of content I had ever consumed before that, the influence of that unique combination of my experiences and more importantly my perception of it is what made it “mine”. And now, there is no space left for the process to exist. So, the overview is borrowed, my opinions on it are borrowed and maybe so are my feelings. 
 
-This is not to say that AI overviews are the reason for it; I am. The AI summary isn't inherently the enemy of my understanding. It is my own tendency of letting the summary replace the experience of reading rather than complement it. Because I pick convenience over participation and engagement. And I am totally the one responsible for it. I am to blame because it my evolutionary tendency as a human being that having choices inherently effects my behaviour. I lack the will power to battle myself. Obviously, OpenAI is not stopping me from picking up a book and reading it right?
+This is not to say that AI overviews are the reason for it; I am. The AI summary isn't inherently the enemy of my understanding. It is my own tendency of letting the summary replace the experience of reading rather than complement it. Because I pick convenience over participation and engagement. And I am totally the one responsible for it. I am to blame because it is my evolutionary tendency as a human being that having choices inherently effects my behaviour. I lack the will power to battle myself. Obviously, OpenAI is not stopping me from picking up a book and reading it right?
 
 --- 
 
