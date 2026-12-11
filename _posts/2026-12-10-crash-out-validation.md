@@ -1,5 +1,5 @@
 ---
-title: crash out validated by Yuval Noah Harrari
+title: crash out validation by Yuval Noah Harrari
 preview: 16
 ---
 
