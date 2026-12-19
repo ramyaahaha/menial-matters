@@ -3,9 +3,8 @@ title: It is only as deep as the shallowness of your breath
 preview: 11
 ---
 
--------
-
-A dump of what vipassana and running got me thinking about{: .center}
+A dump of what vipassana and running got me thinking about
+{: .center}
 
 -------
 
