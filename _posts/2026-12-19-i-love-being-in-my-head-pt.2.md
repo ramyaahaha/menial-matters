@@ -16,7 +16,7 @@ What I do know is that my breath is one of the few things that sits at the bound
 
 And when I do pay attention to it, it brings me back to the only thing that's actually happening: _the present_ - whatever that is.
 
-In the meditation that I practice, one is asked to observe their breath. Not control it, not interpret it, or decipher how it responds to a particular emotion but to simply just observe it. When the mind wanders, naturally as it always does, you notice that too, and gently bring your attention back, to observing.
+In the meditation that I practice, one is asked to observe their breath. Not control it, not interpret it, not to decipher how it changes or gets influenced by a particular emotion but to simply just observe it. When the mind wanders, naturally as it will, you notice that too, and gently bring your attention back, to observing.
 
 What started off as an exercise to use my phone less, gave away more than I’d have expected it to.
 
