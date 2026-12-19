@@ -52,7 +52,7 @@ A compliment can be received and put away. But flirting leaves you with somethin
 
 Flirting is erotic because attention is erotic. And more so because it makes that attention felt. 
 
-A compliment alone is static. Flirting is manoeuvres it into movement.
+A compliment alone is static. Flirting maneuvers it into movement.
 This movement creates tension. The static moment now has somewhere to go. 
 
 ---
