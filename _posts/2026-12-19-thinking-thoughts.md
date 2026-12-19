@@ -129,5 +129,5 @@ The universe isn't particularly as good at performing or pulling of magic as muc
 
 Most things are indeed not quite as deep as we make it to be. And some things, are maybe deeper than we give them credit for. I don’t think the point of us being here is to measure and quantify the depth of events or matters. 
 
-If there’s a point at all, it is to float around on this piece for rock with a companion fire ball taking us around, with another small rock.
+If there’s a point at all, it is to float around on this piece for rock with a companion ball of fire taking us around, with a bunch of other budddy rocks.
 
