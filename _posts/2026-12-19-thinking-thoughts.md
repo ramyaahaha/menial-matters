@@ -1,11 +1,11 @@
 ---
 title: It is only as deep as the shallowness of your breath
-preview: 0
+preview: 11
 ---
 
 -------
 
-A dump of what vipassana and running got me thinking about.
+A dump of what vipassana and running got me thinking about. {: .center}
 
 -------
 
@@ -23,25 +23,36 @@ What started off as an exercise to use my phone less, gave away more than I’d 
 
 -------
 
-Reality is just business
+**Reality is just business**
 
-Attention is what creates our realities. What we pay attention to - becomes our reality. 
+Attention is what creates our realities. 
+What we pay attention to - becomes our reality. 
+
 It’s fascinating how the building brick of our sacred reality, is so far from being sacred. 
 it’s cheap. can be easily borrowed, stolen, redirected, given away or even bought today.
+
 Maybe it’s cheap because it is abundant. 
-This cheapness of my attention is what makes me believe in magic. 
-Both the kind that magicians pull off on the stage and the ones our universe pulls of in the context of our existence. 
+
+This cheapness of my attention is what makes me believe in magic. Both the kind that magicians pull off on the stage and the ones our universe pulls of in the context of our existence. 
 
 --
-Anyone who has ever attempted to do magic themselves, the first truck in the textbook will also tell you that the “how did you do that??” of a trick isn't entirely in what the magician themselves are doing.
+
+Anyone who has ever attempted to do magic themselves, be it the first trick in the textbook, will also tell you that the “how did you do that??” of a trick isn't entirely in what the magician themselves are doing.
+
 An act can be made exponentially more convincing and seemingly “unreal” by just managing to distract us from seeing the entirely what’s happening. 
-The “trick” works by exploiting, and in fact it exists in the gap between what everything that is happening and what/how much of it we're noticing. The art trusts the restlessness of our attention than the magician’s ability to make things appear or disappear. It relies and counts on fickleness of our attention. That’s the act; playing with our attention.
-The universe, I think, pulls off a similar trick. Except it doesn't have to do anything at all. 
-It doesn't have to orchestrate, plan or even intend to do anything. Afterall, the universe, doesn’t owe us a purposeful life or a bunch of experiences that blow our minds. It doesn't need to manufacture extraordinary things for me, or anyone else. There's already more happening than I could possibly pay attention to. 
+
+The “trick” works by exploiting, and in fact it exists in the gap between everything that's happening and what/how much of it we're noticing. The art trusts the restlessness of our attention than the magician’s ability to make things appear or disappear.
+
+It relies and counts on fickleness of our attention. That’s the deed; that's the act; playing with our attention.
+
+The universe, I think, pulls off a similar trick. Except it doesn't have to do anything at all.
+
+It doesn't have to orchestrate, plan or even intend to do anything. Afterall, the universe, doesn’t owe us a purposeful life or a bunch of experiences that blow our minds.
+It doesn't need to manufacture extraordinary things for me, or anyone else. There's already more happening than I could possibly pay attention to. 
 
 -------
 
-Our evolutionary main character syndrome
+**Our evolutionary main character syndrome**
 
 Over time, I’ve understood what Camus was really suggesting in The Myth of Sisyphus - the meaning or the answer we’re looking for isn’t in figuring out if the universe is or isn’t hiding some grand trick from us. 
 It is indifferent to our need to make sense of it or how we try to make sense of it. It is indifferent to our theories of whether it actually owes us anything at all. We keep looking for meaning, coherence and explanations, but the world simply keeps happening. It keeps unfolding. 
@@ -49,11 +60,15 @@ And we make sense of it, almost all the time and very naively mistaking the thin
 There is just so much (with respect to our capacity to process and experience) happening, all the time, that the possibility of something extraordinary (or ordinary) slipping past us is probabilistically guaranteed. 
 We’re all so good with narratives, or at least I am. In wanting to preserve moments, explain coincidences, turn experiences into stories; and believe that the director of the story of my life really thought through the details of the plot. Not consciously as a way of life, but muscle memory.
 All only to realise that, the universe is only doing its thing, with me as an entity deciding to make a film, my attention deciding what all makes the cut, and my wonderful brain writing a screenplay around it. Goes unsaid, I am starring in it - i am the protagonist. 
+
 --
+
 There was a comment I had come across on reddit sometime. It spoke of the notion that the human brain is wired to lie to us, since the moment we’re born; by telling us that we're at the centre of everything experience. 
 That the world, as far as we can perceive it, is happening to us. Even when we're not the key player, even when we're barely a participant, our brains insist on processing everything through the lens of our own experience. 
 It's a little like a fish that cannot comprehend the concept of water because water is simply the condition of its existence. We struggle to imagine a world that isn't organised around our own experience because our experience is the only way we have ever known the world.
+
 --
+
 I think we tend to confuse the depth of our attention with the depth of the thing receiving it. Almost interchangeably. 
 But our capacity or ability to pay attention to something doesn't necessarily tell us anything about its inherent significance. 
 
