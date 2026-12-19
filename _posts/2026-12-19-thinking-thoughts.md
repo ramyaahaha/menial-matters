@@ -5,7 +5,7 @@ preview: 11
 
 -------
 
-A dump of what vipassana and running got me thinking about. {: .center}
+A dump of what vipassana and running got me thinking about{: .center}
 
 -------
 
@@ -74,39 +74,60 @@ With me as an entity deciding to make a film, my attention deciding what all mak
 Goes unsaid, I am starring in it - i am the protagonist. 
 
 --
+
 There was a comment I had come across on reddit sometime. It spoke of the notion that the human brain is wired to lie to us, since the moment we’re born; by telling us that we're at the centre of everything experience. That the world, as far as we can perceive it, is happening to us.
 
-Even when we're not the key player, even when we're barely a participant, our brains insist on processing everything through the lens of our own experience. It's a little like a fish that cannot comprehend the concept of water because water is simply the condition of its existence.
+Even when we're not the key player, even when we're barely a participant, our brains insist on processing everything through the lens of our own experience. It's analogous to a fish that cannot comprehend the concept of water because water is simply the condition of its existence.
 
 We struggle to imagine a world that isn't organised around our own experience because our experience is the only way we have ever known the world.
 
 --
 
-I think we tend to ~confuse~ mistake the depth of our attention with the depth of the thing receiving it. Almost interchangeably. 
+I think we tend to ~~confuse~~ mistake the depth of our attention for the depth of the thing receiving it. Almost interchangeably. 
 
 But our capacity or ability to pay attention to something doesn't necessarily tell us anything about its inherent significance. 
 
 -------
 
-But is it all really that deep?
+**But is it _all_ really that deep?**
+
 Is that why I am looking for meaning in everything? 
-Wanting the coincidence to mean something, the encounter to be fate as if the narrative is what makes the moment more significant that the event or experience itself. 
+
+Wanting the coincidence to mean something, the encounter to be fate as if the narrative is what makes the moment more significant that the event or the experience itself. 
+
 “It’s not that deep Ramya”
-I have spent years of my life dismissing this statement always interpreting as the catch phrase to propagate nihilism. But when I sat down to write what I feel, very often I found myself using the same words. Probably with a different context.
-I used this phrase to shift the burden of an xyz thing being significant from the narrative of the experience to the experience itself. 
-Now, this phrase isn’t a comment on the quantity of significance of a matter as much as it is on dismissing the role of “significance” in the matter itself. 
-I use it as a catch phrase in my m head to get rid of the need for significance, or any meaning and purpose i associate with “significance” altogether. 
+
+I have spent the last few years of my life dismissing this statement always treating as the catch phrase to embed and propagate nihilism. But when often, when I I sat down to write what and how I feel, I found myself using the same words. 
+
+But in a slightly different context.
+
+I used this phrase, to shift the burden of an xyz thing being significant, from the narrative of the matter to the matter itself. 
+
+Now, this phrase isn’t a comment on the quantity of significance of a matter as much as it is on dismissing the role of “significance” in the experience itself. 
+
+I use it as a catch phrase in my head to get rid of the need for significance, or any meaning and purpose i associate with “significance” altogether. 
+
 An experience should be allowed to exist without demanding that it justify its existence. 
-A moment doesn't have to lead somewhere, or teach us something, or become a part of a larger story to be worth having. Not everything is a lesson, Ryan. Sometimes, you just fail.
+
+A moment doesn't have to lead somewhere, or teach us something, or become a part of a larger story to be worth having. 
+
+Not everything is a lesson, Ryan. Sometimes, you just fail.
+
+-----
 
 An experience exists only while it's happening. That’s the nature of it. 
-And attention, even though cheap, is an incredible engineering marvel; the best fit faculty of experience. Just as temporary, fleeting and fickle our attention is, so is any experience. 
+
+And attention, even though cheap, is an incredible engineering marvel by nature; the best fit faculty of experience. Just as temporary, fleeting and fickle our attention is, so is any experience. 
+
 I don't know whether it's the ephemerality of our attention that makes the present so momentary, or the ephemerality of the present that makes our attention so fleeting.
-Regardless, it’s their interaction makes it all worthwhile - if that’s what ultimately matters - to oneself. 
+
+Regardless, it’s their interaction makes it all worthwhile, if that’s what ultimately matters - to oneself. 
 
 ---
 
 The universe isn't particularly as good at performing or pulling of magic as much as we're just very good at witnessing it occasionally.
+
 Most things are indeed not quite as deep as we make it to be. And some things, are maybe deeper than we give them credit for. I don’t think the point of us being here is to measure and quantify the depth of events or matters. 
+
 If there’s a point at all, it is to float around on this piece for rock with a companion fire ball taking us around, with another small rock.
 
