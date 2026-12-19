@@ -1,5 +1,5 @@
 ---
-title: It is only as deep as the shallowness of your breath.
+title: It is only as deep as the shallowness of your breath
 preview: 0
 ---
 
@@ -9,13 +9,16 @@ A dump of what vipassana and running got me thinking about.
 
 -------
 
-Observing is an art (of non-indulgence)
+**Observing is an art (of non-indulgence)**
 
-I have been trying to figure out what is it about focusing on our breath that makes meditation work. What is it about my breath that does the trick that the movement of my hair doesn’t? I don’t know entirely yet. 
-What I do know is that my breath is one of the few things that sits at the boundary of what’s internal and external to my system. It's involuntary, but also a thing I can consciously change. It’s always happening, but rarely ever demands my attention. 
-And when I do pay attention to it, it brings me back to the only thing that's actually happening: the present; whatever that is.
-In the meditation that I practice, one is asked to observe their breath. Not control it, not interpret it, or decipher how it responds to a particular emotion but to simply just observe it. 
-When the mind wanders, naturally as it always does, you notice that too, and gently bring your attention back, to observing.
+I have been trying to figure out what is it about focusing on our breath that makes meditation work. What is it about my breath that does the trick that the movement of my hair doesn’t? I don’t know entirely yet.
+
+What I do know is that my breath is one of the few things that sits at the boundary of what’s internal and external to my system. It is involuntary, but also a thing I can consciously change. It’s always happening, but rarely ever demands my attention. 
+
+And when I do pay attention to it, it brings me back to the only thing that's actually happening: the present - whatever that is.
+
+In the meditation that I practice, one is asked to observe their breath. Not control it, not interpret it, or decipher how it responds to a particular emotion but to simply just observe it. When the mind wanders, naturally as it always does, you notice that too, and gently bring your attention back, to observing.
+
 What started off as an exercise to use my phone less, gave away more than I’d have expected it to.
 
 -------
