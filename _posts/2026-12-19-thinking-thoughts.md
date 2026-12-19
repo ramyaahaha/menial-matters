@@ -58,7 +58,7 @@ It doesn't need to manufacture extraordinary things for me, or anyone else. Ther
 Over time, I’ve understood the essence of what Camus was really suggesting in The Myth of Sisyphus. The answer to the meaning and purpose of our being, that we’re looking for is not in figuring out if the universe is or isn’t hiding some grand trick from us. 
 
 It is indifferent to our need to make sense of it or how we try to make sense of it. It is indifferent to our theories of whether it actually owes us anything at all. 
-We keep looking for meaning, coherence and explanations, but the world simply keeps happening. It keeps unfolding. 
+We keep looking for meaning, coherence and explanations, but the world simply keeps _happening_. It keeps unfolding. 
 
 And we make sense of it, almost all the time and very naively mistaking the things that catch our attention for the things that matter most.
 
@@ -66,7 +66,7 @@ There is just so much happening ("so much" with respect to our capacity to proce
 
 We’re all so good with narratives, or at least I am. 
 
-In wanting to preserve moments, explain coincidences, turn experiences into stories; and believe that the director of the story of my life really thought through the details of the plot. Not consciously as a way of life, but muscle memory.
+In wanting to preserve moments, explain coincidences, turn experiences into stories; and believe that the director of the story of my life really thought through the details of the plot. I do that not consciously as a way of life, but as muscle memory.
 
 All that only to realise, the universe is just _only doing its thing_.
 
@@ -77,7 +77,7 @@ Goes unsaid, I am starring in it - i am the protagonist.
 
 There was a comment I had come across on reddit sometime. It spoke of the notion that the human brain is wired to lie to us, since the moment we’re born; by telling us that we're at the centre of everything experience. That the world, as far as we can perceive it, is happening to us.
 
-Even when we're not the key player, even when we're barely a participant, our brains insist on processing everything through the lens of our own experience. It's analogous to a fish that cannot comprehend the concept of water because water is simply the condition of its existence.
+Even when we're not the key player, even when we're barely a participant, our brains insist on processing everything through the lens of our own experience. It's analogous to a fish unable to comprehend the concept of water because water is simply the condition and entirety of its existence.
 
 We struggle to imagine a world that isn't organised around our own experience because our experience is the only way we have ever known the world.
 
