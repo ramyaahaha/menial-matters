@@ -97,13 +97,13 @@ Wanting the coincidence to mean something, the encounter to be fate as if the na
 
 “It’s not that deep Ramya”
 
-I have spent the last few years of my life dismissing this statement always treating as the catch phrase to embed and propagate nihilism. But when often, when I I sat down to write what and how I feel, I found myself using the same words. 
+I have spent the last few years of my life dismissing this statement always treating as the catch phrase to embed and propagate nihilism. But very often, when I sat down to write what and how I feel, I found myself using the same words. 
 
 But in a slightly different context.
 
 I used this phrase, to shift the burden of an xyz thing being significant, from the narrative of the matter to the matter itself. 
 
-Now, this phrase isn’t a comment on the quantity of significance of a matter as much as it is on dismissing the role of “significance” in the experience itself. 
+Now, this phrase isn’t a comment on the measure of significance of a matter as much as it is on dismissing the role of “significance” in the experience itself. 
 
 I use it as a catch phrase in my head to get rid of the need for significance, or any meaning and purpose i associate with “significance” altogether. 
 
@@ -121,11 +121,11 @@ And attention, even though cheap, is an incredible engineering marvel by nature;
 
 I don't know whether it's the ephemerality of our attention that makes the present so momentary, or the ephemerality of the present that makes our attention so fleeting.
 
-Regardless, it’s their interaction makes it all worthwhile, if that’s what ultimately matters - to oneself. 
+Regardless, it’s their interaction that makes it all worthwhile, if that’s what ultimately matters - to oneself. 
 
 ---
 
-The universe isn't particularly as good at performing or pulling of magic as much as we're just very good at witnessing it occasionally.
+Maybe the universe isn't as good at performing or pulling off magic tricks as much as we're just very good at witnessing it - occasionally.
 
 Most things are indeed not quite as deep as we make it to be. And some things, are maybe deeper than we give them credit for. I don’t think the point of us being here is to measure and quantify the depth of events or matters. 
 
